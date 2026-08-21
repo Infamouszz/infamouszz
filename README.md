@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi there 👋
 
 I'm Guilherme, Computer Science student.
 
@@ -6,15 +6,22 @@ My main carrer path is MlOps/Ai Enginner.
 
 I'm focusing right now in learn about AI architecture, building all of them from scratch.
 
-Learning algorithms/ Artificial inteligence finished: Binary Decision Tree, Random Forest, Polinomial/Linear Regression, Foward Neural Network
+## Finished AIs
+- Binary Decision Tree
+- Random Forest
+- Polinomial/Linear Regression
+- Foward Neural Network
 
+## W.I.P
+- Transformer
 
-| Coluna 1 | Coluna 2 | Coluna 3 |
-| --- | --- | --- |
-| Dado 1 | Dado 2 | Dado 3 |
-| Dado 4 | Dado 5 | Dado 6 |
+## Previous project
+- API for a psiquiatric clinic management
 
-
-Main stack: Java, SpringFramework and MySql.
-
-But i also know: Python, Css, Html and Javascript.
+## Stack
+- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+- ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+- ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+- ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens)
+- ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
