@@ -16,7 +16,7 @@ I'm focusing right now in learn about AI architecture, building all of them from
 - Transformer
 
 ## Previous project
-- API for a psiquiatric clinic management
+- API for a psychiatric clinic management
 
 ## Stack
 - ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
