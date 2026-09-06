@@ -10,7 +10,7 @@ I'm focusing right now in learn about AI architecture, building all of them from
 - Binary Decision Tree
 - Random Forest
 - Polinomial/Linear Regression
-- Foward Neural Network
+- FeedForward Neural Network
 
 ## W.I.P
 - Transformer
