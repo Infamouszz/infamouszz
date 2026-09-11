@@ -2,7 +2,7 @@
 
 I'm Guilherme, Computer Science student.
 
-My main carrer path is MlOps / Ai Engineer.
+My main carrer path is ML Engineer / Ml Ops.
 
 I'm focusing right now in learn about AI architecture, building all of them from scratch.
 
